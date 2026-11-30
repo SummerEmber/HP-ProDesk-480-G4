@@ -8,7 +8,7 @@ Memory             16G DDR4 2133MHz (8G+8G)
 Graphics           Intel HD Graphics 530/630 & AMD RX460/560 2G
 Audio              Conexant CX20632
 Ethernet           Realtek RTL8111H
-Wi-Fi              None
+Wi-Fi              Broadcom BCM94352HMB
 Monitor            UHD 3840x2160
 BIOS Verison       P05 Ver.02.50
 macOS Verison      Sequoia 15.8.3
