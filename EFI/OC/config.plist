@@ -633,15 +633,6 @@
 				<key>bluetoothInternalControllerInfo</key>
 				<data>AAAAAAAAAAAAAAAAAAA=</data>
 			</dict>
-			<key>4D1FDA02-38C7-4A6A-9CC6-4BCCA8B30102</key>
-			<dict>
-				<key>revpatch</key>
-				<string>cpuname</string>
-				<key>revcpu</key>
-				<string>1</string>
-				<key>revcpuname</key>
-				<string>3.6 GHz Intel Core i7-7700</string>
-			</dict>
 		</dict>
 		<key>Delete</key>
 		<dict>
@@ -674,7 +665,7 @@
 			<key>MLB</key>
 			<string></string>
 			<key>ProcessorType</key>
-			<integer>1537</integer>
+			<integer>1797</integer>
 			<key>ROM</key>
 			<data></data>
 			<key>SpoofVendor</key>
@@ -727,7 +718,7 @@
 			<key>PlatformFeature</key>
 			<integer>32</integer>
 			<key>ProcessorType</key>
-			<integer>1537</integer>
+			<integer>1797</integer>
 			<key>SmcVersion</key>
 			<data></data>
 			<key>SystemFamily</key>
